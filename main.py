@@ -4,6 +4,8 @@ import os
 def solve(data):
     nums = list(map(int, data.split()))
     n = nums[0]
+    if n == 1:
+        return 0
     # Pack each edge into one integer (weight, then u, then v; u and v are
     # below 50000, so 16 bits each). Sorting plain integers is faster than
     # sorting tuples, and the weight is recovered with a shift.
